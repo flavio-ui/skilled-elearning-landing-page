@@ -1,0 +1,113 @@
+@media screen and (min-width: 1400px) {
+
+    header {
+        width: 1280px;
+        height: 59px;
+        padding: 24px 80px;
+    }
+
+    img#logo {
+        width: 111px;
+        height: 28px;
+    }
+
+    button#get1 {
+        width: 187px;
+        height: 59px;
+        display: flex;
+        justify-content: center;
+    }
+
+    section#bloco1 {
+        width: 1280px;
+        height: 560px;
+        padding: 64px 80px;
+        overflow: hidden;
+    }
+
+    article#mobile {
+        width: 544px;
+        height: 339px;
+    }
+
+    h1 {
+        width: 457px;
+        height: 135px;
+        font-size: 56px;
+    }
+
+    p#our {
+        width: 457px;
+        height: 81px;
+    }
+
+    button#get2 {
+        width: 187px;
+        height: 59px;
+        display: flex;
+        justify-content: center;
+    }
+
+    div#img {
+        width: 544px;
+        height: 570px;
+        background-image: url(../assets/image-hero-desktop.png);
+        transform: translateY(-40px)  translateX(150%);
+    }
+
+    section#bloco2 {
+        width: 100%;
+        height: 756px;
+        padding: 92px 0px 144px 0px;
+        grid-template: repeat(3, auto) repeat(4, auto);
+        gap: 84px 32px;
+        place-items: center center;
+        place-content: center ;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    div {
+        font-size: 32px;
+    }
+
+    article#Design {
+        grid-area: 1 / 2;
+        
+    }
+
+    article#Photography {
+        grid-area: 2 / 3;
+        grid-column: 1 / 2;
+    }
+
+    article#Crypto {
+        grid-area: 2 / 3;
+        grid-column: 2 / 3;
+    }
+
+    article#Business {
+        grid-area: 2 / 3;
+        grid-column: 3 / 4;
+    }
+
+    div, article#Animation, article#Crypto, article#Business, article#Design, article#Photography {
+        width: 288px;
+        margin: 0;
+    }
+
+    footer {
+        width: 100%;
+        height: 59px;
+        padding: 24px 0px;
+    }
+
+    button#get3 {
+        width: 171px;
+        height: 59px;
+        display: flex;
+        justify-content: center;
+    }
+}
